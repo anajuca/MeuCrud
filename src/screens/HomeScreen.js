@@ -2,9 +2,10 @@ import { FlatList, Text, Button, View } from 'react-native';
 import { useEffect, useState } from 'react';
 import { useNavigation } from '@react-navigation/native';
 
-import { styles } from '../styles/styles';
+import styles from '../styles/styles';
 
-import { getPeople } from '../servers/peopleCrud';
+import { getPeople, deletePerson } from '../servers/peopleCrud';
+import { CardPersonal } from '../components/CardPersonal'
 
 export default function HomeScreen({ }) {
     const navigation = useNavigation();
@@ -16,8 +17,12 @@ export default function HomeScreen({ }) {
     }
 
     useEffect(() => {
-        loadPeople();
-    }, []);
+        const unsubscribe = navigation.addListener('focus', () => {
+            loadPeople();
+        });
+
+        return unsubscribe
+    }, [navigation]);
 
     return (
         <View style={styles.container}>
@@ -26,14 +31,14 @@ export default function HomeScreen({ }) {
 
             <Button
                 title="Adicionar Pessoa"
-                onPress={() => navigation.navite("AddEdit")}
+                onPress={() => navigation.navigate("AddEdit")}
             />
 
             <FlatList
                 data={people}
                 keyExtractor={(item) => item.id.toString()}
 
-                renderItem={(item) => (
+                renderItem={({ item }) => (
                     <CardPersonal
                         item={item}
                         navigation={navigation}

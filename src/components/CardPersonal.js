@@ -1,17 +1,24 @@
-import { Button } from "react-native";
+import { Text, Button, View } from 'react-native';
+import styles from '../styles/styles';
 
-function CardPersonal({ item, navigation, refresh }) {
+import { deletePerson } from '../servers/peopleCrud';
+
+export function CardPersonal({ item, navigation, refresh }) {
 
     return (
         <View style={styles.card}>
 
             <View>
                 <Text style={styles.name}>
-                    {item.name} {item.lastName}
+                    {item.firstName} {item.lastName}
                 </Text>
 
                 <Text style={styles.email}>
                     {item.email}
+                </Text>
+
+                <Text style={styles.phone}>
+                    {item.phone}
                 </Text>
             </View>
 
@@ -28,7 +35,7 @@ function CardPersonal({ item, navigation, refresh }) {
                         refresh();
                     }}
                 />
-                
+
             </View>
 
         </View>

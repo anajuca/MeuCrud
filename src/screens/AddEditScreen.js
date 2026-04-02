@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { View, TextInput, Button } from "react-native";
 
-import { styles } from "../styles/styles";
+import styles from "../styles/styles";
 
-import { createPerson, updatePerson } from "../servers/peopleCrud";
+import { createPerson, updatePerson, deletePerson } from "../servers/peopleCrud";
 
 export default function AddEditScreen({ route, navigation }) {
 
@@ -12,13 +12,15 @@ export default function AddEditScreen({ route, navigation }) {
     const [firstName, setFirstName] = useState(person?.firstName || '');
     const [lastName, setLastName] = useState(person?.lastName || '');
     const [email, setEmail] = useState(person?.email || '');
+    const [phone, setPhone] = useState(person?.phone || '');
 
     async function save() {
 
         const data = {
             firstName,
             lastName,
-            email
+            email,
+            phone
         };
 
         if (person) {
@@ -49,6 +51,11 @@ export default function AddEditScreen({ route, navigation }) {
                 value={email}
                 onChangeText={setEmail}
             />
+            <TextInput
+                placeholder="Phone"
+                value={phone}
+                onChangeText={setPhone}
+            />
             <Button
                 title="Salvar"
                 onPress={save}
@@ -58,6 +65,6 @@ export default function AddEditScreen({ route, navigation }) {
                 onPress={() => navigation.goBack()}
             />
         </View>
-        
+
     );
 }

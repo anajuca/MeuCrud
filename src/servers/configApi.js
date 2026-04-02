@@ -1,1 +1,1 @@
-export const API_URL = "https://few-wolves-flash.loca.lt"
+export const API_URL = "http://localhost:3000"

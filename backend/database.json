@@ -1,0 +1,12 @@
+{
+  "people": [
+    {
+      "id": "14db",
+      "firstName": "thiago",
+      "lastName": "mattos",
+      "email": "thimalegal@gmail.com",
+      "phone": "19999919190"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
