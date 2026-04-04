@@ -1,4 +1,4 @@
-import { Text, Button, View } from 'react-native';
+import { Text, TouchableOpacity, View } from 'react-native';
 import styles from '../styles/styles';
 
 import { deletePerson } from '../servers/peopleCrud';
@@ -23,19 +23,22 @@ export function CardPersonal({ item, navigation, refresh }) {
             </View>
 
             <View>
-                <Button
-                    title="Editar"
+                <TouchableOpacity
+                    style={styles.button}
                     onPress={() => navigation.navigate("AddEdit", { person: item })}
-                />
+                >
+                    <Text style={styles.buttonText}>Editar</Text>
+                </TouchableOpacity>
 
-                <Button
-                    title="Excluir"
+                <TouchableOpacity
+                    style={styles.buttonDanger}
                     onPress={async () => {
                         await deletePerson(item.id);
                         refresh();
                     }}
-                />
-
+                >
+                    <Text style={styles.buttonText}>Excluir</Text>
+                </TouchableOpacity>
             </View>
 
         </View>

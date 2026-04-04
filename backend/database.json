@@ -1,11 +1,144 @@
 {
   "people": [
     {
-      "id": "14db",
-      "firstName": "thiago",
-      "lastName": "mattos",
-      "email": "thimalegal@gmail.com",
-      "phone": "19999919190"
+      "firstName": "Ana",
+      "lastName": "Oliveira",
+      "email": "ana.oli@gmail.com",
+      "phone": "19997938186",
+      "id": "Y0QbUzd8FJE"
+    },
+    {
+      "firstName": "Carlos",
+      "lastName": "Silva",
+      "email": "ca.silva@gmail.com",
+      "phone": "11987654321",
+      "id": "A1B2C3D4E5F"
+    },
+    {
+      "firstName": "Mari",
+      "lastName": "Santos",
+      "email": "mari.san@hotmail.com",
+      "phone": "21976543210",
+      "id": "G6H7I8J9K0L"
+    },
+    {
+      "firstName": "Pedro",
+      "lastName": "Ferreira",
+      "email": "pe.fer@outlook.com",
+      "phone": "31965432109",
+      "id": "M1N2O3P4Q5R"
+    },
+    {
+      "firstName": "Juli",
+      "lastName": "Costa",
+      "email": "juli.cos@gmail.com",
+      "phone": "41954321098",
+      "id": "S6T7U8V9W0X"
+    },
+    {
+      "firstName": "Rafa",
+      "lastName": "Almeida",
+      "email": "rafa.alm@gmail.com",
+      "phone": "51943210987",
+      "id": "Y1Z2A3B4C5D"
+    },
+    {
+      "firstName": "Fer",
+      "lastName": "Lima",
+      "email": "fer.lima@hotmail.com",
+      "phone": "61932109876",
+      "id": "E6F7G8H9I0J"
+    },
+    {
+      "firstName": "Lucas",
+      "lastName": "Pereira",
+      "email": "lu.per@outlook.com",
+      "phone": "71921098765",
+      "id": "K1L2M3N4O5P"
+    },
+    {
+      "firstName": "Bia",
+      "lastName": "Rodrigues",
+      "email": "bia.rod@gmail.com",
+      "phone": "81910987654",
+      "id": "Q6R7S8T9U0V"
+    },
+    {
+      "firstName": "Gus",
+      "lastName": "Martins",
+      "email": "gus.mar@gmail.com",
+      "phone": "91909876543",
+      "id": "W1X2Y3Z4A5B"
+    },
+    {
+      "firstName": "Cami",
+      "lastName": "Nasc",
+      "email": "cami.nas@hotmail.com",
+      "phone": "11898765432",
+      "id": "C6D7E8F9G0H"
+    },
+    {
+      "firstName": "Diego",
+      "lastName": "Carvalho",
+      "email": "di.car@gmail.com",
+      "phone": "21887654321",
+      "id": "I1J2K3L4M5N"
+    },
+    {
+      "firstName": "Lari",
+      "lastName": "Gomes",
+      "email": "lari.gom@outlook.com",
+      "phone": "31876543210",
+      "id": "O6P7Q8R9S0T"
+    },
+    {
+      "firstName": "Thi",
+      "lastName": "Barbosa",
+      "email": "thi.bar@gmail.com",
+      "phone": "41865432109",
+      "id": "U1V2W3X4Y5Z"
+    },
+    {
+      "firstName": "Vane",
+      "lastName": "Ribeiro",
+      "email": "vane.rib@hotmail.com",
+      "phone": "51854321098",
+      "id": "A6B7C8D9E0F"
+    },
+    {
+      "firstName": "Rod",
+      "lastName": "Mendes",
+      "email": "rod.men@gmail.com",
+      "phone": "61843210987",
+      "id": "G1H2I3J4K5L"
+    },
+    {
+      "firstName": "Pati",
+      "lastName": "Araujo",
+      "email": "pati.ara@outlook.com",
+      "phone": "71832109876",
+      "id": "M6N7O8P9Q0R"
+    },
+    {
+      "firstName": "Fel",
+      "lastName": "Sousa",
+      "email": "fel.sous@gmail.com",
+      "phone": "81821098765",
+      "id": "S1T2U3V4W5X"
+    },
+    {
+      "firstName": "Ama",
+      "lastName": "Dias",
+      "email": "ama.dias@hotmail.com",
+      "phone": "91810987654",
+      "id": "Y6Z7A8B9C0D"
+    },
+    {
+      "firstName": "Bruno",
+      "lastName": "Caval",
+      "email": "bru.cav@gmail.com",
+      "phone": "11809876543",
+      "id": "E1F2G3H4I5J"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
