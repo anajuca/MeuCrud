@@ -83,7 +83,7 @@ npx json-server --watch database.json --port 3000
 
 A API ficará disponível em: `http://localhost:3000/people`
 
-### 2. Criar o túnel com Localtunnel
+### 2. Criar o túnel com CloudFlared
 
 Em um **novo terminal**, execute:
 
